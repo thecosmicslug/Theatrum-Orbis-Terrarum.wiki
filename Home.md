@@ -1,1 +1,1 @@
-Welcome to the Theatrum-Orbis-Terrarum wiki!
+Going to compile some notes etc here soon.
