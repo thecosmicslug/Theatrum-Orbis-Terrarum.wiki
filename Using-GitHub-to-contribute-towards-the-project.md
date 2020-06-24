@@ -4,6 +4,7 @@ First off, I run Linux for my work - So if you want windows-friendly equivalent 
 
 Before we can make any changes we need to clone the repository locally and enter it.
 > `git clone https://github.com/thecosmicslug/Theatrum-Orbis-Terrarum.git`
+
 > `cd Theatrum-Orbis-Terrarum.git`
 
 
