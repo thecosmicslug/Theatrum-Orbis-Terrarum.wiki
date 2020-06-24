@@ -1,7 +1,13 @@
-Downloading the Code:
-Pick a branch from the website or use git checkout.
+First off, I run Linux for my work - So if you want windows-friendly equivalent tools & methods you'll have to work that out for yourself.
 
-Forking the Project:
+**Downloading the Code:**
+
+Before we can make any changes we need to clone the repository locally.
+
+Then we pick a branch to work from -- I give each EU4 update its own branch, master branch is always current EU4 version, and testing branch is unstable and clearly not meant for general use!
+
+
+**Forking the Project:**
 Making your own changes/fixes:
 
 Putting your changes in a branch, and opening a pull request:
