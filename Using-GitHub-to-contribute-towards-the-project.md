@@ -21,10 +21,26 @@ Select branch -- only needed for old versions, e.g
 First you will need a GitHub account.
 In the top-right corner of the Theatrum-Orbis-Terrarum page, click Fork. 
 
-Now clone your fork locally
+Now clone your fork locally & keep it sync'd with upstream changes from our repo.
+> `git clone https://github.com/YourUserNameHere/Theatrum-Orbis-Terrarum.git`
+> `cd Theatrum-Orbis-Terrarum.git`
+> `git remote add upstream https://github.com/thecosmicslug/Theatrum-Orbis-Terrarum.git`
+> `git fetch upstream`
 
-Making your own changes/fixes:
+Now you can make your changes to the code, while keeping all other parts of the code in-sync with the original repo if you issue the fetch command again.
 
-Putting your changes in a branch, and opening a pull request:
+So now your all set with a local fork, which can receive updates and contribute back.
+If you can fix an issue with the mod, or make an improvement then first create a local branch on your fork with:
+> `git checkout -b myfix_branch`
 
-Reporting & Fixing Issues:
+Now you can make all changes to the code
+
+Once ready to update your local fork you would issue:
+> `git add .`
+> `git commit`
+
+Then push your branch to GitHub as well,  notice origin means your GitHub fork and the branch we just made changes to.
+> `git push origin myfix_branch`
+
+Now you can send it back to the project like this:
+> `git push upstream myfix_branch`
