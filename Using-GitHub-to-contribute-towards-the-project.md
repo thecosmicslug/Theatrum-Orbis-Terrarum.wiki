@@ -2,7 +2,10 @@ First off, I run Linux for my work - So if you want windows-friendly equivalent 
 
 **Downloading the Code:**
 
-Before we can make any changes we need to clone the repository locally.
+Before we can make any changes we need to clone the repository locally and enter it.
+`git clone https://github.com/thecosmicslug/Theatrum-Orbis-Terrarum.git`
+`cd Theatrum-Orbis-Terrarum.git`
+
 
 Then we pick a branch to work from -- I give each EU4 update its own branch, master branch is always current EU4 version, and testing branch is unstable and clearly not meant for general use!
 
