@@ -7,8 +7,13 @@ Before we can make any changes we need to clone the repository locally and enter
 
 > `cd Theatrum-Orbis-Terrarum.git`
 
-
 Then we pick a branch to work from -- I give each EU4 update its own branch, master branch is always current EU4 version, and testing branch is unstable and clearly not meant for general use!
+
+to view all branches
+> `git branch`
+
+Select branch -- only needed for old versions, e.g
+> `git checkout 1.29`
 
 
 **Forking the Project:**
