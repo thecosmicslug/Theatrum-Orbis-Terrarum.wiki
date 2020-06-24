@@ -1,1 +1,0 @@
-Going to compile some notes etc here soon.
