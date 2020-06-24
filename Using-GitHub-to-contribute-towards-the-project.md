@@ -17,6 +17,12 @@ Select branch -- only needed for old versions, e.g
 
 
 **Forking the Project:**
+
+First you will need a GitHub account.
+In the top-right corner of the Theatrum-Orbis-Terrarum page, click Fork. 
+
+Now clone your fork locally
+
 Making your own changes/fixes:
 
 Putting your changes in a branch, and opening a pull request:
