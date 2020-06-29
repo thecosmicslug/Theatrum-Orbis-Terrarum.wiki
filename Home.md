@@ -58,7 +58,6 @@ Slightly warmer color temperature
 **Interface Font Add-Ons:**
 
 Theatrum Orbis Terrarum - Interface Fonts
-
 Theatrum Orbis Terrarum - Fraktur Interface Fonts
 
 
@@ -70,25 +69,24 @@ If you want to use this mod with a Random New World, you'll need to install the 
 Add-On: Flat Map
 Subscribe to this for a completely flat map. (disables achievements)
 
-This is a complete overhaul of the map, the GUI and many other things. Therefore any other mod that modifies the map, the GUI or water is NOT compatible.
+**List of known compatible mods and mod types**
 
-**List of known compatible mods and mod types:**
-
-    Custom Flag Symbols
-    Roma Universalis
-    Extended Timeline
-    All flag mods
-    Mods that change the unit sprites
-    Loading screens
-    Event pictures (like the Chapel) 
-
+Custom Flag Symbols
+Roma Universalis
+Extended Timeline
+All flag mods
+Mods that change the unit sprites
+Loading screens
+Event pictures (like the Chapel) 
 
 **Compatibility Patches**
 
-    Theatrum Orbis Terrarum for MEIOU & Taxes
-    Standalone version of "Theatrum Orbis Terrarum" for M&T.
+Theatrum Orbis Terrarum for MEIOU & Taxes
+Standalone version of "Theatrum Orbis Terrarum" for M&T.
+
+This is a complete overhaul of the map, the GUI and many other things. Therefore any other mod that modifies the map, the GUI or water is NOT compatible.
 
 **Special Thanks to**
-    _**Kyro**_ for all his work on this excellent mod collection.
-    _**Ryvoin**_ for the basic terrain and water textures.
-    _**Negi**_ for the magic code that makes transparency dynamic and his effort on porting it to 1.19 
+* _**Kyro**_ for all his work on this excellent mod collection.
+* _**Ryvoin**_ for the basic terrain and water textures.
+* _**Negi**_ for the magic code that makes transparency dynamic and his effort on porting it to 1.19 
