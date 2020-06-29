@@ -23,7 +23,7 @@ In the top-right corner of the Theatrum-Orbis-Terrarum page, click Fork.
 
 Now clone your fork locally & keep it sync.
 > `git clone https://github.com/YourUserNameHere/Theatrum-Orbis-Terrarum.git`
-> `cd Theatrum-Orbis-Terrarum.git`
+> `cd Theatrum-Orbis-Terrarum`
 > `git remote add upstream https://github.com/thecosmicslug/Theatrum-Orbis-Terrarum.git`
 > `git fetch upstream`
 
