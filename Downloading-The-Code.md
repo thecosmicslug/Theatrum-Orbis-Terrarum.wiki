@@ -6,12 +6,18 @@ First off, I run Linux for my work - So if you want windows-friendly equivalent 
 .
 > `git clone https://github.com/thecosmicslug/Theatrum-Orbis-Terrarum.git`
 
+This will create the folder 'Theatrum-Orbis-Terrarum' which can be emptied into the games mod folder and played immediately.
+
+**Previous Versions**
+
+Just as before, we clone the project repo into a folder, but this time we have a few more steps.
+
 > `cd Theatrum-Orbis-Terrarum.git`
 
-Then we pick a branch to work from -- I give each EU4 update its own branch, master branch is always current EU4 version, and testing branch is unstable and clearly not meant for general use!
+Next we pick a 'Branch' to work from -- I give each EU4 update its own branch, and master branch is always the current EU4 version.
 
 to view all branches
 > `git branch -a`
 
-Select branch -- only needed for old versions, as master points to current game version. e.g
+Select branch -- e.g
 > `git checkout 1.29`
