@@ -1,4 +1,7 @@
 
+
+First off, I run Linux for my work - So if you want windows-friendly equivalent tools & methods you'll have to work that out for yourself.
+
 **Downloading the Code:**
 .
 > `git clone https://github.com/thecosmicslug/Theatrum-Orbis-Terrarum.git`
