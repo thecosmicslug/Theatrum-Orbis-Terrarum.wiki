@@ -17,7 +17,7 @@ Now clone your fork locally & keep it sync.
 Now you can make your changes to the code, while keeping all other parts of the code in-sync with the original repo if you issue the fetch command again.
 
 If you can fix an issue with the mod, or make an improvement then first create a local branch on your fork with:
-> `git checkout -b myfix_branch`
+> `git checkout myfix_branch`
 
 Now you can make all needed changes to the code, editing/removing/adding files etc..
 
